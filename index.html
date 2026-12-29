@@ -752,7 +752,7 @@ const YR_LABELS={'22':'2022','23':'2023','24':'2024','25':'2025','26':'2026 UC',
 const CNAMES={'miami':'Miami-Dade','broward':'Broward','palm':'Palm Beach'};
 
 const map=L.map('map',{center:[26.1,-80.25],zoom:10});
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',maxZoom:19}).addTo(map);
+L.tileLayer('https://api.mapbox.com/styles/v1/mapbox/light-v11/tiles/{z}/{x}/{y}?access_token=pk.eyJ1IjoibWJsYWtlbWFuIiwiYSI6ImNteDk3dGl1eDBoMDkyem94bmsxbWZya2YifQ.8rSW_3SLnXSW0fOyaaJJoA',{tileSize:512,zoomOffset:-1,attribution:'© Mapbox © OpenStreetMap',maxZoom:19}).addTo(map);
 
 const layers={};
 PROPERTIES.forEach((p,i)=>{
